@@ -2,10 +2,6 @@
   <img src="./assets/banner.svg" alt="Sergio Julian Zona Moreno — AI Engineer" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sergio-julian-zona-moreno/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="https://www.credly.com/users/sergio-julian-zona-moreno"><img src="https://img.shields.io/badge/Credly-D9531E?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>&nbsp;<a href="mailto:sj.zonam@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="https://github.com/SergioZona"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
 ---
 
 ### About Me
@@ -27,12 +23,15 @@
 
 ### Certifications
 
+<!-- CREDLY:START -->
 <p align="center">
-  <a href="https://www.credly.com/users/sergio-julian-zona-moreno"><img src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified AI Practitioner" /></a>&nbsp;<a href="https://www.credly.com/users/sergio-julian-zona-moreno"><img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Cloud Practitioner" /></a>
+  <a href="https://www.credly.com/badges/25c0fa1e-28d5-4e79-86ed-65e677c6ea8a" title="AWS Certified AI Practitioner"><img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="110" /></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/cefce785-0a09-4f4f-afd2-310cbd12ab8f" title="AWS Certified Cloud Practitioner"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="110" /></a>
 </p>
+<!-- CREDLY:END -->
 
 <p align="center">
-  <sub>View verified badges on <a href="https://www.credly.com/users/sergio-julian-zona-moreno">Credly</a> · Chief AI Officer course (<em>Universidad del Rosario</em>) &amp; 25+ courses.</sub>
+  <sub>Auto-synced from <a href="https://www.credly.com/users/sergio-julian-zona-moreno/badges/credly">Credly</a> · Also on <a href="https://skillsprofile.skillbuilder.aws/user/sergio-julian-zona-moreno/certification-badges">AWS Skill Builder</a> · Chief AI Officer course (<em>Universidad del Rosario</em>).</sub>
 </p>
 
 ---
