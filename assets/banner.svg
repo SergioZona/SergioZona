@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Sergio Julian Zona Moreno — AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#172554" />
+      <stop offset="100%" stop-color="#0E4D64" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#94A3B8" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="220" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="220" rx="16" fill="url(#dots)" />
+  <rect width="1200" height="220" rx="16" fill="url(#glow1)" />
+  <rect width="1200" height="220" rx="16" fill="url(#glow2)" />
+
+  <!-- Subtle geometric accent rings -->
+  <circle cx="1070" cy="110" r="145" fill="none" stroke="#38BDF8" stroke-opacity="0.10" stroke-width="1.5" />
+  <circle cx="1070" cy="110" r="95" fill="none" stroke="#7DD3FC" stroke-opacity="0.12" stroke-width="1.5" />
+  <circle cx="1070" cy="110" r="45" fill="none" stroke="#BAE6FD" stroke-opacity="0.15" stroke-width="1.5" />
+
+  <!-- Accent bar -->
+  <rect x="64" y="64" width="4" height="92" rx="2" fill="#38BDF8" />
+
+  <!-- Text -->
+  <text x="88" y="102" fill="#FFFFFF" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">Sergio Julian Zona Moreno</text>
+  <text x="88" y="138" fill="#7DD3FC" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="0.3">AI Engineer  ·  Data, MLOps &amp; Cloud</text>
+  <text x="88" y="164" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Bogotá, Colombia</text>
+</svg>
