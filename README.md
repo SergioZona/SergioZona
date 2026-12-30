@@ -1,71 +1,94 @@
-<!-- Your title -->
-## Hi, I'm Sergio Julian Zona Moreno, a Data Scientist 📊 from Colombia.
-
-<!-- Your badges
-You can use the website to generate badges: https://shields.io/
--->
-
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/SergioZona)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-julian-zona-moreno/)
-[![Instagram](https://img.shields.io/badge/-Instagram-5B42C4?style=flat&labelColor=5B42C4&logo=instagram&logoColor=white)](https://www.instagram.com/sj.zonam/)
-[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:sj.zonam@gmail.com)
-[![Outlook](https://img.shields.io/badge/-Outlook-0078D4?style=flat&logo=Microsoft-Outlook&logoColor=white)](mailto:sj.zona@uniandes.edu.co)
-
-&nbsp;
-
-<!-- Talking about you -->
-**Talking about Personal Stuffs:**
-
-<!-- Any image aligned to the right. Beware the width -->
-<img width="50%" align="right" alt="Github" src="https://img.freepik.com/free-photo/professional-programmer-working-late-dark-office_1098-18705.jpg?t=st=1654467317~exp=1654467917~hmac=19c56059047de50ff933ce5340bac0748a5ffa8ed039b61841b3b44f43c6c943&w=826" />
-
-- 🙎🏻‍ I’m currently a technology, finance and language enthusiast.
-- 🌱 I’m currently learning Advanced Agentic Patterns, LLMs and Computer vision.
-- 💻 Master of Information Engineering @Universidad de los Andes.
-- 🤔 I’m looking for help with Quantum ML.
-- 💬 Ask me about anything, I am happy to help you.
-- 📫 How to reach me: sj.zonam@gmail.com.
-
-**Some languages and tools that I've used (not extensive):** 
-
-<!-- Your github readme stats
-You can use this api: https://github.com/anuraghazra/github-readme-stats
--->
-<p>
-  <a href="https://github.com/onimur/handle-path-oz">
-    <img width="50%" align="right" height="40%" alt="Onimur's github stats" src="https://github-readme-stats.vercel.app/api?username=SergioZona&show_icons=true&hide_border=true" />
-  </a>
-  
-  <!-- Your languages and tools. Be careful with the alignment. 
-  You can use this sites to get logos: https://www.vectorlogo.zone or https://simpleicons.org/
-  -->
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-ar21.svg"></code>
-  <code><img width="10%" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/1920px-Scikit_learn_logo_small.svg.png"></code>
-  <br />
-  <code><img width="10%" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/RStudio_logo_flat.svg/1920px-RStudio_logo_flat.svg.png"></code>
-  <code><img width="10%" src="https://upload.wikimedia.org/wikipedia/commons/7/79/Stata_logo_med_blue.png"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/opencv/opencv-ar21.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/microsoft_powerbi/microsoft_powerbi-ar21.svg"></code>
-  <code><img width="10%" src="https://i0.wp.com/chatgptspanish.org/wp-content/uploads/2023/06/chatgpt-icon-logo.png?fit=2000%2C588&ssl=1"></code>
-  <code><img width="10%" src="https://www.gams.com/img/gams_logo.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/java/java-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/javascript/javascript-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/reactjs/reactjs-ar21.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/nodejs/nodejs-horizontal.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-ar21.svg"></code>
+<!-- Hero Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=200&section=header&text=Sergio%20Julian%20Zona%20Moreno&fontSize=42&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Data%2C%20MLOps%20%26%20Cloud&descSize=18&descAlignY=70" width="100%" alt="Sergio Julian Zona Moreno Banner" />
 </p>
 
-<br />
+<!-- Contact & Credential Badges -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/sergio-julian-zona-moreno/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.credly.com/users/sergio-julian-zona-moreno">
+    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
+  </a>
+  <a href="mailto:sj.zonam@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/SergioZona">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+### About Me
+
+- Systems & Computing Engineer and Economist with a **M.Sc. in Information Engineering** from *Universidad de los Andes*.
+- Focused on building practical AI systems, agentic workflows, data pipelines, and cloud/MLOps infrastructure.
+- Passionate about teaching (former Assistant Professor at Universidad de los Andes), research, and using technology for social impact.
+
+---
+
+### What I Work On
+
+- **Agentic AI & LLMs:** Building RAG systems, multi-agent workflows (`MCP`, `A2A`, `LangGraph`), and LLM inference pipelines (`vLLM`).
+- **MLOps & Cloud:** Deploying scalable AI and data workloads on **AWS**, **Docker**, **Kubernetes**, and **Temporal.io**.
+- **Data & Automation:** Designing ETL pipelines, web crawling/enrichment flows, and workflow automations with Python and **n8n**.
+- **Teaching & Open Source:** Sharing practical AI resources, mentoring, and contributing to social-impact projects.
+
+---
+
+### Certifications
 
 <p align="center">
-  <a href="https://github.com/SergioZona/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergioZona&layout=compact&theme=github" alt="Languages" height="160" />
-  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/sergio-julian-zona-moreno">
+    <img src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified AI Practitioner" />
+  </a>
+  <a href="https://www.credly.com/users/sergio-julian-zona-moreno">
+    <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Cloud Practitioner" />
+  </a>
 </p>
 
+<p align="center">
+  <sub>View verified badges on <a href="https://www.credly.com/users/sergio-julian-zona-moreno">Credly</a> · Chief AI Officer course (*Universidad del Rosario*) & 25+ courses.</sub>
+</p>
 
+---
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,aws,azure,gcp,docker,kubernetes,githubactions,linux,git,fastapi,nodejs,postgres,mongodb,supabase,graphql,kafka" alt="Core Tech Stack" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/A2A-1E3A8A?style=flat-square&logoColor=white" alt="A2A" />
+  <img src="https://img.shields.io/badge/vLLM-3B82F6?style=flat-square&logoColor=white" alt="vLLM" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS Bedrock" />
+  <img src="https://img.shields.io/badge/Weaviate-01CC6A?style=flat-square&logoColor=white" alt="Weaviate" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/badge/Temporal.io-141414?style=flat-square&logo=temporal&logoColor=white" alt="Temporal.io" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+</p>
+
+---
+
+### Featured Open-Source & Public Projects
+
+- **[AIESEC EXPA MCP Server](https://github.com/AIESEC-in-Colombia/aiesec-expa-mcp-model-context-protocol)** — Model Context Protocol (MCP) server for AIESEC's EXPA & GIS GraphQL and Analytics APIs.
+- **[AD ASTRA — Amazon Rainforest Protection (Colombian Air Force)](https://github.com/SergioZona/AD_ASTRA2023-SpaceInvaders)** — Python deep learning library (TensorFlow, Ultralytics, FFmpeg) classifying text, video, and satellite imagery for deforestation and illegal mining.
+- **Paquito — SECOP II NLP Search Engine** *(1st Place, DataJam: Transparency 2022 — USAID, MinTic, Sikuani)* — NLP-powered public procurement search engine deployed on AWS.
+
+> *Note: Several recent enterprise AI, agentic, and MLOps architectures are private under NDA.*
+
+---
+
+### GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SergioZona&show_icons=true&hide_border=true&theme=tokyonight" alt="SergioZona's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergioZona&layout=compact&hide_border=true&theme=tokyonight" alt="SergioZona's Top Languages" height="165" />
+</p>
